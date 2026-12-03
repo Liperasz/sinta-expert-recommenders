@@ -83,6 +83,7 @@ src/bcm/          .BCM model, reader and writer
 src/kb/           schema, rule builder and the two knowledge bases
 src/generate.py   command line generator
 tests/            format and knowledge base tests
+report/          project report (PDF, in Portuguese)
 vendor/           original Expert SINTA package (unchanged)
 ```
 
