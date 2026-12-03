@@ -10,7 +10,7 @@ from kb.schema import check_celebrity, check_title
 
 
 ROOT = Path(__file__).resolve().parent.parent
-AUTHORS = 'Felipe Fonseca - Fundamentos de Sistemas Inteligentes (UTFPR)'
+AUTHORS = 'Felipe Fonseca e Pedro Luca - UTFPR'
 
 BASES = {
     'celebrities': (celebrities, check_celebrity, 'celebrities.json', 'celebridades.bcm'),

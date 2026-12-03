@@ -1,6 +1,6 @@
 # sinta-expert-recommenders
 
-Two rule-based expert systems for [Expert SINTA](https://www.lia.ufc.br/) (the classic Brazilian expert system shell from UFC/LIA), built for the *Fundamentos de Sistemas Inteligentes* course at UTFPR:
+Two rule-based expert systems for [Expert SINTA](https://www.lia.ufc.br/) (the classic Brazilian expert system shell from UFC/LIA), built by Felipe Fonseca and Pedro Luca for the *Fundamentos de Sistemas Inteligentes* course at UTFPR:
 
 | Base | File | Recommends | Items | Rules |
 |---|---|---|---|---|
